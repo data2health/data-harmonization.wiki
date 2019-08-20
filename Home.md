@@ -51,3 +51,53 @@
 * No support for R4 FHIR version yet (slated for 2019)
 * FHIR server will not be on Data Provider physical location, it will be on cloud
 * Managed service deployment failed thrice in azure environment
+
+## Google FHIR Server
+**Pros**
+* Supports getting all patient compartment resources
+* Have a powerful API and maintains API standards
+* Bulk import and export from/to Cloud Storage to FHIR data store
+* Supports batch and transactions inserts
+* Supports all FHIR STU3 resources
+* Support for DICOM and de-identification 
+* Publicly available NIH Chest X-Ray dataset and Cancer Imaging Archive datasets
+* Setup notifications when there is change to your datastore 
+* Supports strong referential integrity
+* Security using oauth2.0 for REST endpoints
+
+**Cons**
+* Google FHIR API is in beta (pre-release) state and might change 
+* FHIR server will not be on Data Provider physical location, it will be on cloud 
+* No support for FHIR R4 version yet
+* No recovery of deleted resources
+* No control over the data store as it is a managed service
+* Id is masked into GUID when storing in to the data store
+* Limitations on search
+
+## Vonk FHIR Server
+**Pros**
+* Supports getting all patient compartment resources
+* Supports RESTful API
+* Supports authentication in licensed version
+* Supports all FHIR STU3 resources (supports custom resources too)
+* Can be configured with various databases like MongoDB, SQL Server, SQLite, Azure Cosmos DB
+* VonkLoader to do bulk upload resources to FHIR server 
+* Can be installed and hosted on Data Partner environment 
+* Control over the data base
+* Validation on incoming resources (Off, Core, Full)
+* Exposes client libraries with various functionalities
+* Separate portal to manage your content (upload .json or .xml, bundle, .zip or batch)
+* Supports Permissive or Strict parsing
+
+**Cons**
+* Limited support for terminology operations
+* Masks user given id and replaces with a GUID
+* Trial version does not expose all the functionalities/capabilities
+* Limitations on search
+* No support for bulk operations
+* Security
+* Support for future releases
+
+## HAPI FHIR Server 4.0.0
+Released on August 14, 2019
+"http://hapifhir.io/"
