@@ -100,4 +100,9 @@
 
 ## HAPI FHIR Server 4.0.0
 Released on August 14, 2019
-"http://hapifhir.io/"
+"http://hapifhir.io/" </br>
+* A new consent framework called ConsentInterceptor that can be used to apply local consent directives and policies, and potentially filter or mask data has been added
+* Initial support for draft FHIR R5 resources has been added
+* Support for GraphQL and the _filter search parameter has been added
+* The ability to perform cascading deletes has been added
+
