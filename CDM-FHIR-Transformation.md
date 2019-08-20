@@ -9,4 +9,4 @@ Build a data infrastructure for conducting patient-centered outcomes research us
 3. Validate the common data architecture through a specific use case that would evaluate the safety of newly approved oncology drugs
 4. Establish methods and develop processes, policies and governance for ongoing curation, maintenance and sustainability of the common data architecture, building upon existing resources, standards and tools
 
-
+BRIDG Model has published a view of CDMH model https://cbiit.github.io/bridg-model/HTML/BRIDG5.3/ 
