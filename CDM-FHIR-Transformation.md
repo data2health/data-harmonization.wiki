@@ -17,3 +17,26 @@ Leverage the mapping between BRIDG and the Four CDMs (PCORnet CDM, i2b2, OMOP an
 * Identify the Resources, profiles and extensions necessary to map the four CDMs to FHIR 
 * Specify the standards based infrastructure components necessary to enable researchers to query multiple existing networks and data models 
 
+## Common data element registration
+<ul>
+<li>Metadata Annotation and Registration
+<ul>
+<li>Makes the meaning of data publicly available and reusable in human and machine readable format, e.g. concept annotations, data validation, data transformation</li>
+<li>Persistent, unique identifier including version number</li>
+<li>Normalizes the meaning of the fields and the data values using standard terminology</li>
+</ul>
+</li>
+<li>Senantically different elements were mapped to the same BRIDG Class.attribute (DEC)</li>
+<li>NCI Registration of CDMs in caDSR</li>
+<li>Annotation with common terminology concepts</li>
+<li>Since we already have mapped each CDM data element to BRIDG, we can derive the FHIR-BRIDG mappings using the caDSR metadata</li>
+</ul>
+
+## Challenges and Future Solutions
+* Systems and Data Heterogeneity (Database): Various relational database management systems in use by data partners
+* Systems and Data Heterogeneity (CDM Versions): CDMH data partners running different versions of CDMs
+* Systems and Data Heterogeneity (Terminologies): CDMH data partners running different versions of controlled terminologies or no terminologies
+* Systems and Data Heterogeneity (Optimization): Technical requirements for production-scale data query failures due to out of memory and temporary storage limitations when using traditional relational database systems 
+* Systems and Data Heterogeneity (Source Data Variations): Differences in the data loaded into the CDM
+* Systems and Data Heterogeneity (Variations in Tables Mapping): Differences in the tables and mapping used between the CDMs at different sites, often due to tables being optional during implementation 
+* Additional challenges for agencies: Logistical/Organizational, Lack of access to de-identified EHR and claims data for queries development and testing, Variations in data partners infrastructure
