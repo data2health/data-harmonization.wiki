@@ -10,3 +10,10 @@ Build a data infrastructure for conducting patient-centered outcomes research us
 4. Establish methods and develop processes, policies and governance for ongoing curation, maintenance and sustainability of the common data architecture, building upon existing resources, standards and tools
 
 BRIDG Model has published a view of CDMH model https://cbiit.github.io/bridg-model/HTML/BRIDG5.3/ 
+
+## CDMH HL7 FHIR Implementation Guide
+Leverage the mapping between BRIDG and the Four CDMs (PCORnet CDM, i2b2, OMOP and Sentinel) and BRIDG to FHIR Mappings to create:
+* Mappings between the Four CDMs and FHIR 
+* Identify the Resources, profiles and extensions necessary to map the four CDMs to FHIR 
+* Specify the standards based infrastructure components necessary to enable researchers to query multiple existing networks and data models 
+
