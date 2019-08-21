@@ -17,7 +17,7 @@ Leverage the mapping between BRIDG and the Four CDMs (PCORnet CDM, i2b2, OMOP an
 * Identify the Resources, profiles and extensions necessary to map the four CDMs to FHIR 
 * Specify the standards based infrastructure components necessary to enable researchers to query multiple existing networks and data models 
 
-## Common data element registration
+## Common Data Element Registration
 <ul>
 <li>Metadata Annotation and Registration
 <ul>
