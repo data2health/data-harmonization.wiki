@@ -5,7 +5,7 @@
 |Bulk Insert Endpoints/Tools|Yes|No|Yes|Yes|Yes|Yes|
 |FHIR Version|R4(python)|STU3|STU3|R4|R4|R4|
 |Database control/<br>location|Yes/On premise|No/Cloud|No/Cloud|Yes/On premise|Yes/On premise|Yes/On premise|
-|Data security/<br>Compliance|N/A|Yes/Unknown|Yes|N/A|N/A|N/A|
+|Data security/<br>Compliance|N/A|Yes/<br>Unknown|Yes|N/A|N/A|N/A|
 |External Terminology Server|No|No|No|Unknown|No|No|
 <td colspan = "7" align="right"> Sai Simhadri, Raju Hemadri, Vandana Chopra</td>
 
