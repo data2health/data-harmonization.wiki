@@ -109,20 +109,31 @@ Released on August 14, 2019
 * 50 changes
 * new logo
 * New Interceptor Framework
-     massive architectural change with very little user-visible differences at first
-     Interceptors will be able to be attached to any event in HAPI FHIR
-     Interceptors can be global or thread specific
+    * massive architectural change with very little user-visible differences at first
+    * Interceptors will be able to be attached to any event in HAPI FHIR
+    * Interceptors can be global or thread specific
 * Interceptors: Progress
-     create new framework (100% complete)
-		maintain backwords compatibility
-		convert existing interceptors to use new framework (50% complete)
-		introduce pointcuts to internal elements of JPA server (50% complete)
-		introduce performance utilities for JPA server (25%)
-		introduce consent service using framework (25%)
+    * create new framework (100% complete)
+    * maintain backwords compatibility
+    * convert existing interceptors to use new framework (50% complete)
+    * introduce pointcuts to internal elements of JPA server (50% complete)
+    * introduce performance utilities for JPA server (25%)
+    * introduce consent service using framework (25%)
 * JPA Starter Project
-     properties file now configures everything:
-			database platform
-			FHIR features
-			Subscriptions (REST Hook, Email, Websocket)
-			CORS
-			https://github.com/hapifhir/hapi-fhir-jpaserver-starter
+    * properties file now configures everything:
+    * database platform		
+    * FHIR features
+    * Subscriptions (REST Hook, Email, Websocket)
+    * CORS
+    * [jpaserver starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter)
+* Security Fix in Testpage Overlay <br>
+  a potential scripting vulnerability in the Testpage overlay was discovered
+		this vulnerability could allow unintended disclosure of cookies, etc
+		users of the testpage overlay are recommended to upgrade immediately
+* Server Enhancements <br>
+    * JSON Patch has been rewritten to be more complete, more robust, and have better error message
+	Validator Enhancements
+    * support for Questionnaire enableWhen 
+    * many ValueSet-based code validations can now be performed without needding Lucene
+    * many fixes involving complex slicing validation
+* JPA Enhancements
