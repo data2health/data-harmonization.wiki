@@ -105,3 +105,24 @@ Released on August 14, 2019
 * Support for _GraphQL_ and the _filter search parameter has been added
 * The ability to perform cascading deletes has been added
 
+## HAPI FHIR 3.8.0 (Hippo) release: (May 2019)
+* 50 changes
+* new logo
+* New Interceptor Framework
+     massive architectural change with very little user-visible differences at first
+     Interceptors will be able to be attached to any event in HAPI FHIR
+     Interceptors can be global or thread specific
+* Interceptors: Progress
+     create new framework (100% complete)
+		maintain backwords compatibility
+		convert existing interceptors to use new framework (50% complete)
+		introduce pointcuts to internal elements of JPA server (50% complete)
+		introduce performance utilities for JPA server (25%)
+		introduce consent service using framework (25%)
+* JPA Starter Project
+     properties file now configures everything:
+			database platform
+			FHIR features
+			Subscriptions (REST Hook, Email, Websocket)
+			CORS
+			https://github.com/hapifhir/hapi-fhir-jpaserver-starter
