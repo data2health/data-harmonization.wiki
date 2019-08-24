@@ -106,8 +106,6 @@ Released on August 14, 2019
 * The ability to perform cascading deletes has been added
 
 ## HAPI FHIR 3.8.0 (Hippo) release: (May 2019)
-* 50 changes
-* new logo
 * New Interceptor Framework
     * massive architectural change with very little user-visible differences at first
     * Interceptors will be able to be attached to any event in HAPI FHIR
@@ -131,9 +129,20 @@ Released on August 14, 2019
 		this vulnerability could allow unintended disclosure of cookies, etc
 		users of the testpage overlay are recommended to upgrade immediately
 * Server Enhancements <br>
-    * JSON Patch has been rewritten to be more complete, more robust, and have better error message
-	Validator Enhancements
+ JSON Patch has been rewritten to be more complete, more robust, and have better error message
+* Validator Enhancements
     * support for Questionnaire enableWhen 
     * many ValueSet-based code validations can now be performed without needding Lucene
     * many fixes involving complex slicing validation
 * JPA Enhancements
+    * many performance enhancements
+    * composite search parameters are now used in more cases for better performing searches
+    * a number of corner-case search bugs have been fixed
+    * $expunge operation is now much more performance
+    * Client ID mode introduced: it is now possible to use numeric client assigned IDs (not default, but can be turn on)
+    * migrator tool now supports migration from 2.5
+* What's Next?
+    * ongoing work on interceptor APIs and consent
+    * work is beginning on an EMPI API
+    * Bulk data support - Import/Export
+    * Terminology service performance enhancements (ValueSet expansion/validation enhancements)
