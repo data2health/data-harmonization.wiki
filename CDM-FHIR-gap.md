@@ -1,3 +1,0 @@
-* [Common Data Model to FHIR (FDA/NCATS/CDC/NCI)](https://github.com/data2health/data-harmonization/wiki/CDM-FHIR-Transformation)
-* PCORnet to FHIR (Mayo)
-* Camp FHIR (UNC)
