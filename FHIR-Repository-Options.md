@@ -1,4 +1,4 @@
-[HL7 FHIR Servers for testing](https://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing){:target="_blank"}
+[HL7 FHIR Servers for testing](https://wiki.hl7.org/index.php?title=Publicly_Available_FHIR_Servers_for_testing)
 
 |FHIR Server | Bunsen | MS FHIR Opensource/<br>Managed | Google FHIR | Vonk FHIR (licensed) | HAPI FHIR | Smile CDR |
 |------------|--------|----------------------------|-------------|----------------------|-----------|-----------|
@@ -125,7 +125,7 @@ Released on August 14, 2019
     * FHIR features
     * Subscriptions (REST Hook, Email, Websocket)
     * CORS
-    * [jpaserver starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter){:target="_blank"}
+    * [jpaserver starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter)
 * Security Fix in Testpage Overlay <br>
   a potential scripting vulnerability in the Testpage overlay was discovered
 		this vulnerability could allow unintended disclosure of cookies, etc
