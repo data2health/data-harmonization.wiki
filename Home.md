@@ -1,5 +1,5 @@
 Welcome to the data-harmonization wiki!
-* CDM FHIR gap
+* Resources relevant to addressing the CDM FHIR gap:
     * [Common Data Model to FHIR (FDA/NCATS/CDC/NCI)](https://github.com/data2health/data-harmonization/wiki/CDM-FHIR-Transformation)
     * [OMOP to FHIR (Mayo)](https://github.com/BD2KOnFHIR/FHIROntopOHDSI)
     * [Camp FHIR (UNC)](https://github.com/NCTraCSIDSci/camp-fhir)
